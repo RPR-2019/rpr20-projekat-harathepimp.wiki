@@ -11,7 +11,7 @@
 11. Da li je potreban posrednik izmedju podnosioca zahtjeva i referenta, koji ce vrsiti dodjelu referentu, odnosno proslijedjivanje?
 12. Na koje nacine je moguce razvrstati zahtjeve (prioritet, hitni postupak, razne kategorije u zavisnosti od vrste zahtjeva)?
 13. Da li je potrebna prijava na aplikaciju?
-14. Ko su sve korisnici aplikacije?
+14. Ko su sve korisnici aplikacije i kakve su im privilegije potrebne za rad sa zahtjevima(da li vide sve zahtjeve ili samo svoje, da li mogu naknadno doradjivati i obradjivadozvoleti zahtjeve, itd.)?
 15. Da li je podnosiocima zahtjeva potrebna prijava na aplikaciju?
 16. Sta je sve potrebno da bi podnosilac zahtjeva kreirao prijavu, ako je ista potrebna ili je ista unaprijed odredjena u bazi podataka?
 17. Kakav nacin cuvanja podataka se preferira, da se cuvaju u samom uredu opcine ili kod nekog nezavisnog lica?
