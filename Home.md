@@ -1,3 +1,4 @@
+0. Kako izgleda jedan zahtjev(detaljnije pojasniti)?
 1. Koje su sve vrste zahtjeva koji se mogu evidentirati(kategorije)?
 2. Koji sve podatke podnosilac zahtjeva treba dati (ime, prezime, mail, broj telefona, maticni broj, drzavavljanstvo, mjesto prebivalista, itd)?
 3. Sta je sve potrebno da se radi sa pojedinacnim zahtjevima(brisanje, dodjeljivanje uposlenicima  opstine, odbijanje, prihvatanje, dalje procesuiranje, pisani odgovor kao neka vrsta maila, itd.)?
