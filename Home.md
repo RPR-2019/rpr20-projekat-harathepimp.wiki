@@ -8,7 +8,7 @@
 7. Da li je potrebno da podnosilac zahtjeva moze vidjeti sve svoje zahtjeve(rijeseni i nerijeseni)?
 8. Ako se zahtjevi proslijedjuju zasebnim referentima?
 9. Kakve sve dozvole prilikom rada sa zahjevom ima referent, a kakve podnosilac zahtjeva?
-10. Sta je sve sadrzano u jednom zahtjevu (prioritet, referent koji ga objadjuje) i koje podatke tko moze vidjeti?
+10. Sta je sve sadrzano u jednom zahtjevu (prioritet, referent koji ga objadjuje) i koje podatke ko moze vidjeti?
 11. Da li je potreban posrednik izmedju podnosioca zahtjeva i referenta, koji ce vrsiti dodjelu referentu, odnosno proslijedjivanje?
 12. Na koje nacine je moguce razvrstati zahtjeve (prioritet, hitni postupak, razne kategorije u zavisnosti od vrste zahtjeva)?
 13. Da li je potrebna prijava na aplikaciju?
